@@ -26,6 +26,8 @@ import re
 import sys
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # The three Soroban attribute macros whose expansion llvm-cov maps back to
 # the attribute line. Only plain invocations (no arguments) are matched,
 # which is the form used across apps/contracts.
